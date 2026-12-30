@@ -1,0 +1,10 @@
+# your own settings and anything the script writes
+config.ini
+log.txt
+check.txt
+*.log
+*.bak*
+__pycache__/
+*.pyc
+.env
+**/.env
